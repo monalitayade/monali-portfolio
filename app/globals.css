@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -18,4 +18,32 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+} */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.swiper-slider .swiper {
+  padding: 0 30px 30px;
+}
+.swiper-slider .swiper .swiper-pagination {
+  bottom: -4px;
+}
+.swiper-slider .swiper-button-prev,
+.swiper-slider .swiper-button-next {
+  width: 30px;
+  height: 30px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+}
+.swiper-slider .swiper-button-prev:after,
+.swiper-slider .swiper-button-next::after {
+  font-size: 15px;
+}
+
+img {
+  object-fit: contain;
 }
